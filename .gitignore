@@ -1,0 +1,25 @@
+# Audio files (large)
+*.wav
+*.mp3
+*.mp4
+*.m4a
+
+# Model weights
+finetuned_model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Dataset audio (keep metadata only)
+dataset/wavs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.idea/
+.vscode/
