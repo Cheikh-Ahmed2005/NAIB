@@ -14,6 +14,14 @@ Fine-tuning an open-source AI model to read a speech by Mauritania's founding pr
 
 ---
 
+## 🎧 Listen to the Result
+
+> Click below to listen directly on GitHub:
+
+**[▶ output.wav — Generated Hassaniya Speech (77s)](https://github.com/Cheikh-Ahmed2005/NAIB/blob/main/output.wav)**
+
+---
+
 ## 🧠 Approach
 
 ### Model
